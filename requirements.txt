@@ -1,0 +1,13 @@
+streamlit
+pandas
+openpyxl
+fastapi
+uvicorn[standard]
+pydantic
+openai
+python-dotenv
+pypdf
+python-docx
+pytest
+httpx
+reportlab

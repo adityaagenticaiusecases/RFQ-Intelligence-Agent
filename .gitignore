@@ -1,0 +1,38 @@
+
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.pytest_cache/
+.streamlit/secrets.toml
+output/*
+!output/.gitkeep
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Python virtual environment
+.venv/
+venv/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing cache
+.pytest_cache/
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated RFQ documents
+data/generated_rfqs/
